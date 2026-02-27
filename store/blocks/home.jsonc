@@ -1,0 +1,16 @@
+{
+  "store.home": { 
+    "blocks": [
+      "rich-text",
+      "hello-bia"
+    ]
+  },
+  "rich-text": { 
+    "props": { 
+      "text": "Loja teste Bia",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1"
+    }
+  }
+}
